@@ -9,6 +9,9 @@ Vervangt de zware n8n-workflow (RSS/Atom/sitemap/YouTube → samenvatten via Gro
 
 ## Documentatie
 
+![Preview](preview.png)
+
+
 - [`docs/STARTPROMPT.md`](docs/STARTPROMPT.md) – startprompt voor elke AI (Claude Code, Mistral Vibe, Cline)
 - [`docs/STATUS.md`](docs/STATUS.md) – huidige status en volgende stap
 - `docs/AGENTS.md` – ⭐ bron van waarheid (wordt opgesteld in Fase 0 door Claude Code)
